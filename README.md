@@ -20,10 +20,12 @@ your population to another world by rocket.
 > **LinCity-NG** project and the original **LinCity** authors. **Please go play and support the
 > original!** (see [CREDITS.md](CREDITS.md)).
 >
-> **Snapshot:** `v1` — **2026-06-02**.
+> **This port snapshot:** `v1` — built **2026-06-02**.
+> **Based on upstream:** **LinCity-NG 2.15.0** (git snapshot **2025-05-30**).
 
-> Mechanics and constants were ported from the lincity-ng C++ source (`src/lincity/`). Graphics,
-> sound and music are the original LinCity-NG assets (GPL + CC-BY-SA) — see [CREDITS.md](CREDITS.md).
+> Mechanics, constants, art, sound and music were ported from **LinCity-NG 2.15.0 (git, 2025-05-30)** —
+> the C++ source under `src/lincity/` and the assets under `data/`. Graphics, sound and music are the
+> original LinCity-NG media (GPL + CC-BY-SA) — see [CREDITS.md](CREDITS.md).
 
 ---
 

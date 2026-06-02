@@ -11,6 +11,7 @@ https://github.com/lincity-ng/lincity-ng
 - Original game design, balance and mechanics: **LinCity-NG** by the lincity-ng
   project — https://github.com/lincity-ng/lincity-ng — and the original
   **LinCity** by I J Peters and Greg Sharp.
+- Ported from **LinCity-NG 2.15.0** (git snapshot **2025-05-30**).
 
 ## Bundled assets (under `assets/`)
 The graphics (`assets/tiles/`), sound effects (`assets/sounds/`) and music

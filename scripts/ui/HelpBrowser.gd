@@ -12,7 +12,7 @@ extends PanelContainer
 
 const HELP_DIR := "res://assets/help/"
 const LINK_COLOR := "#6cf"
-const VERSION_STRING := "LinCity-NG 2.15.0 (git) 2025-05-30"
+const VERSION_STRING := "LinCity-NG Godot Port v1\nPorted from LinCity-NG 2.15.0 (git, 2025-05-30)"
 
 var _label: RichTextLabel
 var _back_btn: Button
