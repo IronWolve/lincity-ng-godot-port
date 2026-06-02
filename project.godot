@@ -1,0 +1,40 @@
+; Engine configuration file.
+; LinCity-NG Godot — a Godot 4 port of the lincity-ng city simulation.
+
+config_version=5
+
+[application]
+
+config/name="LinCity-NG Godot"
+config/description="A Godot 4 port of the lincity-ng city/economy simulation."
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://icon.svg"
+run/main_scene="res://scenes/main_menu.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.13, 0.15, 0.13, 1)
+textures/vram_compression/import_etc2_astc=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/locale/strings.ca.translation", "res://assets/locale/strings.cs.translation", "res://assets/locale/strings.da.translation", "res://assets/locale/strings.de.translation", "res://assets/locale/strings.el.translation", "res://assets/locale/strings.en.translation", "res://assets/locale/strings.es.translation", "res://assets/locale/strings.fr.translation", "res://assets/locale/strings.gd.translation", "res://assets/locale/strings.gl.translation", "res://assets/locale/strings.hu.translation", "res://assets/locale/strings.ja.translation", "res://assets/locale/strings.nl.translation", "res://assets/locale/strings.pl.translation", "res://assets/locale/strings.pt_BR.translation", "res://assets/locale/strings.ru.translation", "res://assets/locale/strings.sv.translation", "res://assets/locale/strings.tr.translation", "res://assets/locale/strings.zh_CN.translation")
+
+[input]
+
+build_cancel={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194305,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)]
+}
+toggle_pause={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":32,"physical_keycode":0,"key_label":0,"unicode":32,"location":0,"echo":false,"script":null)]
+}

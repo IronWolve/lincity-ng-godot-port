@@ -1,0 +1,11 @@
+# Godot 4
+.godot/
+.import/
+export.cfg
+export_presets.cfg.bak
+*.translation
+
+# build artifacts
+build/
+*.exe
+*.pck

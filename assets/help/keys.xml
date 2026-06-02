@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Document style="helpdocument">
+	<p style="htitle">Keys &amp; Controls</p>
+	<p style="hp">Mouse: left-click places the selected building (or inspects in Inspect mode); right-click bulldozes; the mouse wheel zooms.</p>
+	<li>WASD / Arrow keys — pan the camera</li>
+	<li>I — switch to Inspect mode (also cancels the current build tool)</li>
+	<li>X — close the building info panel (or click empty land / the × button)</li>
+	<li>Q — Query tool · H — hide buildings · V — cycle map overlays</li>
+	<li>Esc — open / close the in-game menu</li>
+	<li>Space — pause / resume the simulation</li>
+	<li>F11 — toggle fullscreen</li>
+	<li>P — pollution overlay</li>
+	<li>O — power overlay</li>
+	<li>C — service-cover overlay</li>
+	<li>F5 — save game</li>
+	<li>F9 — load game</li>
+	<li>F1 — open this help</li>
+	<p style="hsubtitle">See also:</p>
+	<li><a href="help">Help index</a></li>
+</Document>

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d2h3hcfdo8vpc"
+
+[deps]
+
+files=["res://assets/locale/strings.en.translation", "res://assets/locale/strings.ca.translation", "res://assets/locale/strings.cs.translation", "res://assets/locale/strings.da.translation", "res://assets/locale/strings.de.translation", "res://assets/locale/strings.el.translation", "res://assets/locale/strings.es.translation", "res://assets/locale/strings.fr.translation", "res://assets/locale/strings.gd.translation", "res://assets/locale/strings.gl.translation", "res://assets/locale/strings.hu.translation", "res://assets/locale/strings.ja.translation", "res://assets/locale/strings.nl.translation", "res://assets/locale/strings.pl.translation", "res://assets/locale/strings.pt_BR.translation", "res://assets/locale/strings.ru.translation", "res://assets/locale/strings.sv.translation", "res://assets/locale/strings.tr.translation", "res://assets/locale/strings.zh_CN.translation"]
+
+source_file="res://assets/locale/strings.csv"
+dest_files=["res://assets/locale/strings.en.translation", "res://assets/locale/strings.ca.translation", "res://assets/locale/strings.cs.translation", "res://assets/locale/strings.da.translation", "res://assets/locale/strings.de.translation", "res://assets/locale/strings.el.translation", "res://assets/locale/strings.es.translation", "res://assets/locale/strings.fr.translation", "res://assets/locale/strings.gd.translation", "res://assets/locale/strings.gl.translation", "res://assets/locale/strings.hu.translation", "res://assets/locale/strings.ja.translation", "res://assets/locale/strings.nl.translation", "res://assets/locale/strings.pl.translation", "res://assets/locale/strings.pt_BR.translation", "res://assets/locale/strings.ru.translation", "res://assets/locale/strings.sv.translation", "res://assets/locale/strings.tr.translation", "res://assets/locale/strings.zh_CN.translation"]
+
+[params]
+
+compress=true
+delimiter=0
+unescape_keys=false
+unescape_translations=true

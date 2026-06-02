@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<Document style="helpdocument">
+	<p style="htitle">Credits</p>
+	<p style="hp">An unofficial, fan-made Godot 4 port of the gameplay of LinCity-NG. Not affiliated with or endorsed by the original developers or the Godot Foundation. All credit goes to the original authors.</p>
+	<p style="hsubtitle">Original game</p>
+	<p style="hp">Based on LinCity-NG by the LinCity-NG project, and the original LinCity by I J Peters and Greg Sharp. Please support the original:</p>
+	<li>LinCity-NG on GitHub: <a href="https://github.com/lincity-ng/lincity-ng">github.com/lincity-ng/lincity-ng</a></li>
+	<p style="hsubtitle">Art, sound &amp; music</p>
+	<p style="hp">The original LinCity-NG assets, dual-licensed under the GPL v2 and CC-BY-SA v2. Music tracks by pronobozo and Robert van Herk.</p>
+	<p style="hsubtitle">This fan port</p>
+	<p style="hp">An independent Godot port. Made with the Godot Engine (godotengine.org). Distributed under the GNU General Public License v2 or later. See CREDITS.md for full attribution.</p>
+	<p style="hsubtitle">See also:</p>
+	<li><a href="help">Help index</a></li>
+</Document>
